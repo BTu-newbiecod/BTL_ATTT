@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      xmlns:th="http://www.thymeleaf.org"
+      layout:decorate="~{layout}">
+<head>
+  <title>Error - SecureFS</title>
+</head>
+<body>
+
+<div layout:fragment="content"
+     class="flex-1 bg-vault-card rounded-xl shadow-lg border border-gray-700/50 p-8 flex flex-col items-center justify-center text-center h-full">
+
+  <i data-lucide="alert-triangle" class="w-24 h-24 text-red-500 mb-6 opacity-80"></i>
+
+  <h1 class="text-7xl font-bold text-red-500 mb-4 tracking-wider" th:text="${errorCode}">404</h1>
+
+  <h2 class="text-2xl font-semibold text-gray-200 mb-2">Something went wrong!</h2>
+
+  <p class="text-gray-400 mb-8 max-w-md" th:text="${errorMessage}">
+  </p>
+
+  <a th:href="@{/}"
+     class="flex items-center space-x-2 bg-gray-700/60 hover:bg-gray-600 text-white px-6 py-3 rounded-lg transition duration-200 border border-gray-600">
+    <i data-lucide="arrow-left" class="w-5 h-5"></i>
+    <span>Return to Home</span>
+  </a>
+
+</div>
+
+</body>
+</html>
