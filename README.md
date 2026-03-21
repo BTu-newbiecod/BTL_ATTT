@@ -1,6 +1,6 @@
 # Secure File System
 
-> Hệ thống lưu trữ file nội bộ với mã hóa đầu cuối (End-to-End Encryption)
+### Hệ thống lưu trữ file nội bộ với mã hóa đầu cuối (End-to-End Encryption)
 
 ---
 
@@ -144,7 +144,7 @@ feature/core-encryption
 
 ---
 
-### 🔌 Code to Interface
+### Code to Interface
 
 * Controller gọi Impl
 * Controller gọi Interface
