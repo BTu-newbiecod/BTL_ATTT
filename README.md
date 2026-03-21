@@ -18,7 +18,7 @@
 
 ### Vấn đề thực tế
 
-Nhân viên thường gửi file nhạy cảm (lương, hợp đồng, tài liệu nội bộ) qua Zalo/Email.
+Nhân viên thường gửi file nhạy cảm (lương, hợp đồng, tài liệu nội bộ) qua Zalo/Email. <br>
 → Nếu bị hack hoặc lộ thiết bị → **toàn bộ dữ liệu bị đọc được**
 
 ---
