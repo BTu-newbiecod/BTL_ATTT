@@ -6,11 +6,11 @@
 
 ## Mục lục
 
-* [1. Giới thiệu dự án](#1-giới-thiệu-dự-án)
-* [2. Công nghệ sử dụng](#2-công-nghệ-sử-dụng)
-* [3. Kiến trúc tổng thể](#3-kiến-trúc-tổng-thể)
-* [4. Quy tắc](#4-quy-tắc)
-* [5. Cấu hình Database](#5-cấu-hình-database)
+[1. Giới thiệu dự án](#1-giới-thiệu-dự-án) <br>
+[2. Công nghệ sử dụng](#2-công-nghệ-sử-dụng) <br>
+[3. Kiến trúc tổng thể](#3-kiến-trúc-tổng-thể) <br>
+[4. Quy tắc](#4-quy-tắc) <br>
+[5. Cấu hình Database](#5-cấu-hình-database)
 
 ---
 
