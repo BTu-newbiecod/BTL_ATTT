@@ -38,15 +38,14 @@ File trên web:  **Hiển thị bình thường**
 ---
 ## 2. Công nghệ sử dụng
 
-| Công nghệ             | Mục đích              | Mức độ                    |
-| --------------------- | --------------------- | ------------------------- |
-| **Java 17**           | Ngôn ngữ chính        | OOP, File IO             |
-| **Spring Boot**       | Backend framework     | Controller, Service, Repository |
-| **Spring Security**   | Auth (Login/Register) | Hiểu config cơ bản        |
-| **JPA / Hibernate**   | ORM DB                | Entity + query            |
-| **AES (Java Crypto)** | Mã hóa file           | Quan trọng                |
-| **Apache PDFBox**     | Convert PDF → Image   | Biết dùng                 |
-| **Tailwind CSS**      | UI                    | Cơ bản                    |
+| Công nghệ           | Mục đích              | 
+| ------------------- | --------------------- |
+| **Spring Boot**     | Backend framework     |
+| **Spring Security** | Auth (Login/Register) |
+| **JPA / Hibernate** | ORM DB                |
+| **AES (Java Crypto)** | Mã hóa file           |
+| **Apache PDFBox**   | Convert PDF → Image   |
+| **Tailwind CSS**    | UI                    |
 
 ---
 
